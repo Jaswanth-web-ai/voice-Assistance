@@ -1,0 +1,41 @@
+2026-04-03 12:51:11,778 - INFO - Could not import comtypes.gen, trying to create it.
+2026-04-03 12:51:11,780 - INFO - Created comtypes.gen directory: 'C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-04-03 12:51:11,781 - INFO - Writing __init__.py file: 'C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen\__init__.py'
+2026-04-03 12:51:11,812 - INFO - Using writeable comtypes cache directory: 'C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-04-03 12:51:11,859 - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-04-03 12:51:11,977 - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-04-03 12:51:12,311 - INFO - # Generating comtypes.gen.SpeechLib
+2026-04-03 12:51:12,348 - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-04-03 12:51:12,350 - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-04-03 12:51:12,371 - INFO - # Generating comtypes.gen.stdole
+2026-04-03 12:51:40,160 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 12:51:40,160 - INFO - Using writeable comtypes cache directory: 'C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-04-03 12:51:54,580 - WARNING - Unrecognized user: passion
+2026-04-03 12:52:10,048 - ERROR - Speech recognition could not understand audio
+2026-04-03 12:52:10,182 - WARNING - Unrecognized user: 
+2026-04-03 12:53:58,209 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 12:53:58,209 - INFO - Using writeable comtypes cache directory: 'C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-04-03 12:56:45,578 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 12:56:45,579 - INFO - Using writeable comtypes cache directory: 'C:\Users\LENOVO\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-04-03 13:08:20,033 - INFO - Could not import comtypes.gen, trying to create it.
+2026-04-03 13:08:20,036 - INFO - Created comtypes.gen directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
+2026-04-03 13:08:20,036 - INFO - Writing __init__.py file: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen\__init__.py'
+2026-04-03 13:08:20,043 - INFO - Using writeable comtypes cache directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
+2026-04-03 13:08:20,091 - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-04-03 13:08:20,103 - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-04-03 13:08:20,560 - INFO - # Generating comtypes.gen.SpeechLib
+2026-04-03 13:08:20,595 - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-04-03 13:08:20,598 - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-04-03 13:08:20,631 - INFO - # Generating comtypes.gen.stdole
+2026-04-03 13:10:53,206 - WARNING - Unrecognized command: now open
+2026-04-03 13:11:07,486 - WARNING - Unrecognized command: open email
+2026-04-03 13:40:12,567 - INFO - Imported existing <module 'comtypes.gen' from 'D:\\Users\\LENOVO\\anaconda3\\envs\\vasavi\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 13:40:12,589 - INFO - Using writeable comtypes cache directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
+2026-04-03 13:42:28,132 - INFO - Imported existing <module 'comtypes.gen' from 'D:\\Users\\LENOVO\\anaconda3\\envs\\vasavi\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 13:42:28,132 - INFO - Using writeable comtypes cache directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
+2026-04-03 13:45:37,633 - INFO - Imported existing <module 'comtypes.gen' from 'D:\\Users\\LENOVO\\anaconda3\\envs\\vasavi\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 13:45:37,633 - INFO - Using writeable comtypes cache directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
+2026-04-03 13:50:29,427 - INFO - Imported existing <module 'comtypes.gen' from 'D:\\Users\\LENOVO\\anaconda3\\envs\\vasavi\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 13:50:29,427 - INFO - Using writeable comtypes cache directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
+2026-04-03 13:52:42,404 - INFO - Imported existing <module 'comtypes.gen' from 'D:\\Users\\LENOVO\\anaconda3\\envs\\vasavi\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-03 13:52:42,404 - INFO - Using writeable comtypes cache directory: 'D:\Users\LENOVO\anaconda3\envs\vasavi\lib\site-packages\comtypes\gen'
